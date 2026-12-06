@@ -1,0 +1,9 @@
+.fiche{gap:56px!important;padding:40px 64px!important;align-items:flex-start}
+.fiche img{border-radius:18px;width:48%!important}
+.fiche h1{font-size:40px;margin:0 0 6px}
+.fiche .prix{font-size:24px;color:#8a5a44;margin:0 0 18px}
+.fiche p{font-size:16px;line-height:1.6}
+.fiche select{padding:8px 12px;border-radius:10px;border:1px solid #cfc5b8}
+.fx-reas{list-style:none;padding:16px 0 0;margin:18px 0 0;border-top:1px solid #e6ded2;font-size:14.5px;color:#4d4640}
+.fx-reas li{margin:6px 0}.fx-reas li::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#5b6e4f;margin-right:10px;vertical-align:middle}
+.btn{width:100%}

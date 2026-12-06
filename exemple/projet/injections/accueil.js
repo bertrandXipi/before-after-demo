@@ -1,0 +1,3 @@
+(function(){var b=document.querySelector('.banner');var h=document.createElement('section');h.className='hx';
+h.innerHTML='<div><small>Grès tourné à la main</small><h1>Des pièces uniques pour la table de tous les jours</h1><p>Bols, tasses et vases façonnés un par un dans notre atelier. Chaque pièce garde la trace de la main qui l\'a tournée.</p><div class="cta"><a href="#">Voir la boutique</a><a href="#">Idées cadeaux</a></div></div><img src="img/vase.svg" alt="">';
+b.after(h);var r=document.createElement('div');r.className='reas';r.innerHTML='<span><b>Livraison offerte</b> dès 60 €</span><span><b>Pièces uniques</b>, faites main</span><span><b>Emballage</b> prêt à offrir</span>';h.after(r);})();

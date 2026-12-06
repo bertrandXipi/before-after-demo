@@ -1,0 +1,13 @@
+{
+ "nom": "demo",
+ "pause_ms": 500,
+ "un_ecran": true,
+ "masquer_toujours": [],
+ "consentement": [],
+ "ecrans": [
+  {"id": "m-accueil", "app": "mob", "url": "http://127.0.0.1:8613/index.html", "hauteur": 844, "avant": {}, "apres": {"css": ["injections/commun.css", "injections/accueil.css"], "js": ["injections/accueil.js"]}},
+  {"id": "accueil", "app": "ordi", "url": "http://127.0.0.1:8613/index.html", "hauteur": 900, "avant": {}, "apres": {"css": ["injections/commun.css", "injections/accueil.css"], "js": ["injections/accueil.js"]}},
+  {"id": "fiche", "app": "ordi", "url": "http://127.0.0.1:8613/produit.html", "hauteur": 900, "avant": {}, "apres": {"css": ["injections/commun.css", "injections/fiche.css"], "js": ["injections/fiche.js"]}},
+  {"id": "panier", "app": "ordi", "url": "http://127.0.0.1:8613/panier.html", "hauteur": 900, "avant": {}, "apres": {"css": ["injections/commun.css", "injections/panier.css"], "js": ["injections/panier.js"]}}
+ ]
+}

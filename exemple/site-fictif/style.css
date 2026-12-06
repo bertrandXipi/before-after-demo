@@ -1,0 +1,18 @@
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333;background:#fff}
+a{color:#0645ad}
+.top{background:#555;color:#fff;font-size:12px;padding:6px 12px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #ccc}
+.logo{font-size:22px;font-weight:bold;color:#333;text-decoration:none}
+nav a{margin:0 8px;font-size:14px}
+.banner{background:#ddd;padding:40px 20px;text-align:center}
+.banner h1{font-size:28px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px}
+.card{border:1px solid #ccc;padding:8px;font-size:14px}
+.card img{width:100%;display:block}
+.prix{font-weight:bold}
+.fiche{display:flex;gap:20px;padding:20px}
+.fiche img{width:45%}
+.btn{background:#888;color:#fff;border:0;padding:10px 16px;font-size:14px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}
+footer{padding:20px;font-size:12px;color:#777;border-top:1px solid #ccc}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}.fiche{flex-direction:column}.fiche img{width:100%}nav{display:none}}

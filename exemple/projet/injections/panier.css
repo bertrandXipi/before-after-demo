@@ -1,0 +1,7 @@
+.px{padding:36px 64px!important;display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.px h1{font-size:36px;margin:0 0 18px;grid-column:1/-1}
+.px table td,.px table th{border:0!important;border-bottom:1px solid #e6ded2!important;padding:14px 8px!important;font-size:15px}
+.px .bar{background:#fff;border:1px solid #e6ded2;border-radius:16px;padding:20px}
+.px .bar p{margin:0 0 10px;font-size:15px}.px .jauge{height:8px;background:#efe7db;border-radius:9px;overflow:hidden}.px .jauge i{display:block;height:100%;width:72%;background:#5b6e4f}
+.px .up{display:flex;gap:12px;margin-top:16px}.px .up div{flex:1;display:flex;align-items:center;gap:10px;font-size:14px;border:1px solid #e6ded2;border-radius:12px;padding:8px}
+.px .up img{width:52px;border-radius:8px}.px .up button{margin-left:auto;border:0;background:#2f3b35;color:#fff;border-radius:50%;width:28px;height:28px;font-size:16px}

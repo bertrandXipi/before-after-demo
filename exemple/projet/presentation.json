@@ -1,0 +1,38 @@
+{
+  "marque": "Atelier Brume (boutique fictive)",
+  "logo": "logo.svg",
+  "logo_h": 30,
+  "titre_page": "Atelier Brume · Démo avant / après",
+  "description": "Démonstration de l'outil sur une boutique fictive : vraies pages du site, retouchées dans un navigateur, avant / après.",
+  "titre_court": "Démo avant / après",
+  "couleurs": {"accent": "#2f3b35", "accent_fonce": "#1f2924", "accent_clair": "#eef1ec", "encre": "#1f1b18", "texte": "#3b3530", "gris": "#6b625a", "bord": "#e6ded2", "bord_fort": "#cfc5b8", "creme": "#faf7f2", "creme2": "#f1ebe2", "or": "#8a5a44"},
+  "polices": {
+    "link": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap\" rel=\"stylesheet\">",
+    "titre": "'Fraunces', Georgia, serif", "texte": "'Inter', -apple-system, sans-serif", "script": "'Fraunces', Georgia, serif", "ui": "'Inter', -apple-system, sans-serif"
+  },
+  "bouton_haut": {"texte": "Voir les écrans", "lien": "#cartes"},
+  "hero": {
+    "surtitre": "Atelier Brume · boutique fictive de démonstration",
+    "titre": "Le même site, avant et après",
+    "script": "retouché dans un navigateur, sans rien toucher en ligne",
+    "chapo": [
+      "Atelier Brume n'existe pas : c'est une petite boutique de céramique inventée pour montrer l'outil sans exposer de site client.",
+      "Chaque « avant » est une capture du site tel qu'il est servi. Chaque « après » est la même page, retouchée par du CSS et du JavaScript injectés dans un navigateur headless. Le site lui-même n'est jamais modifié."
+    ]
+  },
+  "libelles": {"avant": "Avant : le site tel quel", "apres": "Après : la proposition", "avantAlt": "Avant, site actuel : ", "apresAlt": "Après, proposition : ", "seul": "Proposition"},
+  "methode": {
+    "titre": "Comment lire cette page",
+    "points": [["loupe", "« Avant » : capture du site fictif, servi en local."], ["pinceau", "« Après » : la même page, retouchée dans un navigateur headless."], ["bouclier", "Produits, prix et seuil de livraison sont ceux du site fictif, repris tels quels."]],
+    "note": "Faites glisser le curseur sur chaque écran pour comparer."
+  },
+  "sommaire_sous": "accueil, fiche produit, panier",
+  "ecrans": [
+    {"id": "m-accueil", "app": "mob", "titre": "Sur téléphone, on comprend tout de suite ce que vend l'atelier", "chapo": "Le bandeau « Bienvenue sur notre boutique » ne dit rien. La proposition montre une pièce, une promesse claire et deux portes d'entrée.", "points": ["Titre qui décrit l'offre : grès tourné à la main.", "Deux boutons : la boutique, les idées cadeaux.", "Réassurance visible : livraison offerte dès 60 €."], "partie": {"num": "Partie 1", "titre": "L'accueil", "texte": "Dire en une seconde ce que l'on vend."}},
+    {"id": "accueil", "app": "ordi", "titre": "Sur ordinateur, un accueil qui donne envie d'entrer", "chapo": "Même contenu, même catalogue : seuls la hiérarchie, la typographie et les couleurs changent.", "points": ["Grande image produit et titre éditorial.", "Bandeau de réassurance sous le premier écran.", "Cartes produits sans cadres, prix mis en valeur."]},
+    {"id": "fiche", "app": "ordi", "titre": "La fiche produit rassure près du bouton", "chapo": "Le délai et la livraison offerte étaient en petit sous le bouton. Ils remontent dans une liste courte, à côté de l'achat.", "points": ["Prix et titre plus lisibles.", "Bouton d'ajout pleine largeur.", "Trois repères : expédition, livraison offerte, pièce unique."], "partie": {"num": "Partie 2", "titre": "Fiche et panier", "texte": "Lever les doutes au moment d'acheter."}},
+    {"id": "panier", "app": "ordi", "titre": "Le panier montre ce qu'il manque pour la livraison offerte", "chapo": "Avec 43 € d'articles et un seuil de 60 €, il reste 17 €. Une jauge et un produit du catalogue proche de ce montant aident à le franchir.", "points": ["Même panier des deux côtés : Bol Ondée et Tasse Nuit, 43 €.", "« Plus que 17,00 € pour débloquer la livraison offerte ».", "Assiette Sable (22 €) proposée en un clic."]}
+  ],
+  "sections": [],
+  "pied": "Démonstration de l'outil demo-avant-apres sur une boutique fictive · Captures du 6 décembre 2026"
+}
